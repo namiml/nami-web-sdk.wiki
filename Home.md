@@ -1,0 +1,1 @@
+Here are the resources related to the Nami Web SDK
