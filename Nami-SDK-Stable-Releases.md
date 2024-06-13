@@ -38,7 +38,7 @@
   - **NamiPaywallManager.buySkuComplete** - Method to notify Nami SDK when a purchase succeeded for conversion reporting.
   - **NamiPaywallManager.buySkuCancel** - Method to notify Nami SDK when a user cancelled the purchase flow, or an error occurred.
 
-### Known Isuses
+### Known Issues
 - When user actions are taken on the paywall, paywall callbacks are not being called. 
 - `NamiPaywallManager`'s `buySkuComplete` and `buySkuCancel` methods are not fully implemented.
 - `NamiCustomerManager`'s `setAnonymousMode` method is not fully implemented.
