@@ -1,0 +1,48 @@
+# Release Notes for Nami Web SDK Version 1.0.0
+**Release Date:** June 13, 2024
+
+### New Features
+- **Nami** - Introduced `Nami` to provide core functionality to initialize the SDK.
+  - **Nami.configure** -Method to initialize and configure the SDK using a `NamiConfiguration` object.
+  - **NamiConfiguration** - Defines the structure of the configuration object used by `Nami.configure`.
+  - **NamiLanguageCodes** - Defines the languages supported by Nami paywalls.
+
+ - **NamiCampaignManager** - Introduced `NamiCampaignManager` to launch paywalls and manage campaigns.
+   - **NamiCampaignManager.launch** - Method to launch paywalls.
+   - **NamiCampaignManager.allCampaigns** - Method to get a list of available `NamiCampaign`s.
+   - **NamiCampaignManager.isCampaignAvailable** - Method to check if a matching campaign is available, returning a boolean.
+   - **NamiCampaignManager.refresh** - Method to request that available campaigns be refreshed.
+   - **NamiCampaignManager.registerAvailableCampaignsHandler** - Method to register a callback that is called when campaigns are updated.
+   - **NamiCampaign** - Defines the structure of the campaign objects.
+   
+- **NamiCustomerManager** - Introduced `NamiCustomerManager` to manager customer related functionality.
+  - **NamiCustomerManager.isLoggedIn** - Method to check if a customer is logged in, returning a boolean.
+  - **NamiCustomerManager.loggedInId** - Method to get the unique customer identifier associated with the current device.
+  - **NamiCustomerManager.login** - Method to provide a customer id to link one or more devices to a known customer.
+  - **NamiCustomerManager.logout** - Method to disassociate a device from a customer identifier.
+  - **NamiCustomerManager.registerAccountStateHandler** - Method to register a callback that is called when a customer is logged in or logged out.
+  - **NamiCustomerManager.setCustomerAttribute** - Method to set an attribute in an on-device key/value store for use for paywall personalization uses cases.
+  - **NamiCustomerManager.getCustomerAttribute** - Method to get the current stored value, if available, for the provided key in the on-device customer key/value store.
+  - **NamiCustomerManager.clearCustomerAttribute** - Method to remove a key from the on-device customer key/value store.
+  - **NamiCustomerManager.clearAllCustomerAttributes** - Method to clear all customer attributes in the on-device key/value store.
+  - **NamiCustomerManager.setAnonymousMode** - Method to set the anonymous mode for the customer.
+
+- **NamiPaywallManager** - Introduce `NamiPaywallManager` to manage paywalls.
+  - **NamiPaywallManager.setProductDetails** - Method to set product and price details to be used by the paywall.
+  - **NamiPaywallManager.registerSignInHandler** - Method to register a callback for when the customer clicks a sign in button on the paywall.
+  - **NamiPaywallManager.registerCloseHandler** - Method to register a callback for when the customer clicks on a close button on the paywall.
+  - **NamiPaywallManager.registerDeeplinkActionHandler** - Method to register a callback for when a customer clicks on a deeplink button on the paywall.
+  - **NamiPaywallManager.registerBuySkuHandler** - Method to register a callback for when a customer clicks on a buy button on the paywall.
+  - **NamiPaywallManager.registerRestoreHandler** - Method to register a callback wfor when a customer clicks to restore a previous purchase.
+  - **NamiPaywallManager.buySkuComplete** - Method to notify Nami SDK when a purchase succeeded for conversion reporting.
+  - **NamiPaywallManager.buySkuCancel** - Method to notify Nami SDK when a user cancelled the purchase flow, or an error occurred.
+
+### Known Isuses
+- When user actions are taken on the paywall, paywall callbacks are not being called. 
+- `NamiPaywallManager`'s `buySkuComplete` and `buySkuCancel` methods are not fully implemented.
+- `NamiCustomerManager`'s `setAnonymousMode` method is not fully implemented.
+- Impression or conversion reporting not yet implemented
+- Launch context is not yet implemented
+
+### Additional Notes
+Please refer to the documentation for detailed usage instructions and examples.
