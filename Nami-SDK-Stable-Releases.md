@@ -1,5 +1,6 @@
-# Release Notes for Nami Web SDK Version 1.0.0
-**Release Date:** June 13, 2024
+# 1.0.0 (June 13, 2024)
+
+## Changelog
 
 ### New Features
 - **Nami** - Introduced `Nami` to provide core functionality to initialize the SDK.
