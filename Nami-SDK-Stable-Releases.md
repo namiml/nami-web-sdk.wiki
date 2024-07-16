@@ -1,6 +1,22 @@
-# 1.0.0 (June 13, 2024)
+## 1.1.0 (June 24, 2024)
 
-## Changelog
+### New Features
+- **NamiCustomerManager.setAnonymousMode** - Method to enable anonymous mode for the customer, concealing their identity from system tracking for privacy.
+- **NamiCampaignManager.launch** - Implemented the `paywallActionHandler` to allow registering a callback to receive paywall-related events.
+- **NamiPaywallManager.registerBuySkuHandler** - Method to register a callback invoked when the user initiates a purchase action.
+
+### Bug Fixes
+- Resolved compatibility issues with the Lit web component library and server-side rendering.
+- Fixed rendering issues with subscription periods and pricing in paywalls.
+- Fixed connectivity issues related to custom API hosts.
+- Enhanced the display for different icons.
+
+### Known Issues
+- `NamiPaywallManager`'s `buySkuComplete` and `buySkuCancel` methods are not fully implemented.
+- Impression or conversion reporting not yet implemented.
+- Launch context is not yet implemented.
+
+# 1.0.0 (June 13, 2024)
 
 ### New Features
 - **Nami** - Introduced `Nami` to provide core functionality to initialize the SDK.
