@@ -1,4 +1,4 @@
-## 1.1.0 (June 24, 2024)
+# 1.1.0 (June 24, 2024)
 
 ### New Features
 - **NamiCustomerManager.setAnonymousMode** - Method to enable anonymous mode for the customer, concealing their identity from system tracking for privacy.
