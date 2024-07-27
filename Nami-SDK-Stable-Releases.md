@@ -1,4 +1,19 @@
-# 1.1.0 (June 24, 2024)
+# Changelog
+
+## 1.2.0 (July 27, 2024)
+
+### New Features
+- **NamiCampaignManager.launch** - Implemented `paywallLaunchContext` and `resultCallback` in `NamiCampaignManager.launch` in order to provide the paywall additional details.
+- **NamiPaywallManager.buySKUCancel** - Implemented `NamiPaywallManager.buySKUCancel` to let Nami know the user has canceled their paywall purchase.
+- **NamiPayallManager.buySKUComplete** - Implemented `NamiPaywallManager.buySKUComplete` to let Nami know the user has completed their paywall purchase.
+- **Impression / Conversion Reporting** - Implemented impression / conversion reporting for paywall analytics.
+- **Improved paywall load time** - Paywalls render signficantly faster when immediately displayed.
+
+### Bug Fixes
+- Provide consistent typing with other Nami SDKs.
+- Provide consistent APIs with other Nami SDKs.
+
+## 1.1.0 (June 24, 2024)
 
 ### New Features
 - **NamiCustomerManager.setAnonymousMode** - Method to enable anonymous mode for the customer, concealing their identity from system tracking for privacy.
@@ -16,7 +31,7 @@
 - Impression or conversion reporting not yet implemented.
 - Launch context is not yet implemented.
 
-# 1.0.0 (June 13, 2024)
+## 1.0.0 (June 13, 2024)
 
 ### New Features
 - **Nami** - Introduced `Nami` to provide core functionality to initialize the SDK.
