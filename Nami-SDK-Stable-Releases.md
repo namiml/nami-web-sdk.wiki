@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.3.0 (August 12, 2024)
+
+### New Features
+- **NamiEntitlementManager** - Implemented `NamiEntitlementManager` for Nami to manage entitlements.
+- **NamiEntitlementManager.active** - Retrieve all active entitlements for a user on the current device.
+- **NamiEntitlementManager.isEntitlementActive** - Check if a single entitlement is currently active.
+- **NamiEntitlementManager.refresh** - Manually trigger a refresh of the user's latest active entitlements from the Nami services.
+- **NamiEntitlementManager.registerActiveEntitlementsHandler** - Register a callback to react to a potential changes to the active entitlements for the user
+- **NamiEntitlement** - Object that contains data about an entitlement on the Nami Platform.
+- **Support hidden components** - Hide components without removing them from your paywalls.
+- **New components** - Video and collapsable components.
+- **Improved timeout and error handling**
+
+## Bug Fixes
+- Provide consistent typing with other Nami SDKs.
+- Updated the JavaScript version to ECMAScript2021 for better backward compatability.
+
+## Breaking changes
+- `NamiConfiguration`'s `appPlatformId` is now `appPlatformID` for consistentcy with other Nami SDKs
+- `NamiPaywallManager.buySkuComplete` has a much simpler (but modified) interface.
+
 ## 1.2.0 (July 27, 2024)
 
 ### New Features
