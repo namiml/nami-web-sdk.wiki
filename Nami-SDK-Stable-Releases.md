@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.2 (August 14, 2024)
+
+### Bug Fixes
+  - Support Conditional components based on product entitlement
+  - Respect conditions based on product groups
+
+## 1.3.1 (August 12, 2024)
+
+### Bug Fixes
+  - `SHOW_PAYWALL` event action is being triggered as `UNKNOWN`
+
 ## 1.3.0 (August 12, 2024)
 
 ### New Features
