@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.4.0 (September 5, 2024)
+
+## New Features
+- Support for HLS in Video component
+- Support for Responsive Grid component
+- Add `NamiCustomerManager.deviceId`
+- Add `NamiCustomerManager.registerJourneyStateHandler`, `journeyState` (subscription management-only)
+- Add `NamiEntitlementManager.clearProvisionalEntitlementGrants` (subscription management-only)
+
+## Enhancements
+- Allow passing product groups to paywall via campaign launch
+
+## Bug Fixes
+- Find product by id rather than name
+- Fix text component spacing issue
+
+## Improvements
+- Modify type definitions for `NamiPaywallManager.registerSignInHandler`, `NamiPaywallManager.registerCloseHandler`, `NamiPaywallManager.registerBuySkuHandler`, `NamiPaywallManager.registerDeeplinkActionHandler`, `NamiCustomerManager.registerAccountStateHandler`, `NamiCampaignManager.launch` handlers to match Nami React Native SDK
+
 ## 1.3.2 (August 14, 2024)
 
 ### Bug Fixes
