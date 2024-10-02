@@ -1,5 +1,34 @@
 # Changelog
 
+## 1.5.1 (October 2, 2024)
+
+## Enhancements
+- Add `TOGGLE_CHANGE` and `PAGE_CHANGE` paywall events
+
+## Bugfixes
+- Fix carousel component swiper
+- Fix flex alignment
+- Fix hero video not redenering correctly in Safari
+
+## 1.5.0 (September 26, 2024)
+
+## New Features
+- Support for advanced video features
+- Support for carousel component
+
+## Enhancements
+- Improve fallback data handling
+- Support repeatable list inside collapse component
+- Support vertical alignment on product container
+- Align `removeAllListeners` behavior with RN SDK
+
+## Bugfixes
+- Fix segment picker cursor
+- Fix hidden component handling
+- Fix responsive grid spacing and scrolling
+- Fix background video and gradient container
+- Fix background video position
+
 ## 1.4.0 (September 5, 2024)
 
 ## New Features
