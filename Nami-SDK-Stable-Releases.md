@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.2 (October 24, 2024)
+
+## Bugfixes
+- Fix an issue where the wrong campaign rule was being used for a given placement label
+- Fix issue where the wrong initial config campaign rule was being used
+- Fix an issue where background video on mobile goes into full screen player
+- Fix an issue with focus events on connected TV platforms
+- Fix an issue with login / logout state handling
+- Fix an issue with free trial and promotional offer display
+- Fix several UI issues with carousel and stack components
+
 ## 1.5.1 (October 2, 2024)
 
 ## Enhancements
