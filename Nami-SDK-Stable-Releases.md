@@ -4,7 +4,7 @@
 
 ## Bugfixes
 - Fix an issue where the wrong campaign rule was being used for a given placement label
-- Fix issue where the wrong initial config campaign rule was being used
+- Fix an issue where the wrong initial config campaign rule was being used
 - Fix an issue where background video on mobile goes into full screen player
 - Fix an issue with focus events on connected TV platforms
 - Fix an issue with login / logout state handling
