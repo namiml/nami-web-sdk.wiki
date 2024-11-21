@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.3 (November 21, 2024)
+
+## Bugfixes
+- Resolve an issue where the collapse component caret icon was not updating when expanded
+
+## Enahncements
+- Support scaling on TV devices for optimal display on 720p, 1080p, 4K, and 8K devices
+
 ## 1.5.2 (October 24, 2024)
 
 ## Bugfixes
