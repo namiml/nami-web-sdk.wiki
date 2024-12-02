@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.3 (December 2, 2024)
+
+## Bugfixes
+- Resolve an issue with product button and container focus on TV devices
+
 ## 1.5.3 (November 21, 2024)
 
 ## Bugfixes
