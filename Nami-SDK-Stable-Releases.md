@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.5.7 (Feb 20, 2025)
+
+## Bugfixes
+- Resolve additional type issue encountered with certain initial config files
+
+## 1.5.6 (Feb 19, 2025)
+
+## Bugfixes
+- Resolve type issue encountered with certain initial config files
+
+## 1.5.5 (January 16, 2025)
+
+## Enhancements
+- Add optional `purchaseChannel` to `NamiConfiguration` to pass through to `NamiPaywallEvent`  analytics
+
 ## 1.5.4 (December 2, 2024)
 
 ## Bugfixes
