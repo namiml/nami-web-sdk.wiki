@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.5.8 (Mar 28, 2025)
+## 1.5.8 (Apr 1, 2025)
 
 ## Bugfixes
 - Resolve an issue where toggle component event was firing twice
