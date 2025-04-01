@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.5.8 (Mar 28, 2025)
+
+## Bugfixes
+- Resolve an issue where toggle component event was firing twice
+- Resolve an issue where toogle switch state was re-rendering due to parent page
+- Resolve an issue where additional spacing was being applied
+
 ## 1.5.7 (Feb 20, 2025)
 
 ## Bugfixes
