@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.9 (Apr 2, 2025)
+
+## Bugfixes
+- Resolve incorrect downscaling on 720p TV devices
+
 ## 1.5.8 (Apr 1, 2025)
 
 ## Bugfixes
