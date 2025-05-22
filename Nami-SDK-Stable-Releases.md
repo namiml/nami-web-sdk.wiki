@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.5.10 (May 22, 2025)
+
+## Enhancements
+- Support focused styling on buttons and toggle
+- Support tab key focus for collapsible component
+- Support alt tags on images
+
+## Bugfixes
+- Fix toggle switch not preserving state on re-render
+- Fix additional spacing in text list items
+- Fix issue with screenreader and collapsed content
+
 ## 1.5.9 (Apr 2, 2025)
 
 ## Bugfixes
